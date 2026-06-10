@@ -118,7 +118,7 @@ Yesterday, I went to the market and bought some fruits.
 
 The project can be deployed on:
 
-* Streamlit Community Cloud
+* Streamlit Community Cloud   https://grammerly-clone-4ahopcds64tgtzgjx7c8rh.streamlit.app/
 * Hugging Face Spaces
 * Render
 * Railway
